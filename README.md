@@ -4,7 +4,7 @@
 ### About Me:
 - 🌟 Passionate about Data Science & Machine Learning
 - 📚 Currently studying at **Vistula University (6th semester)**
-- 📞 Contact: **[yuriihyrun@gmail.com](mailto:yuriihyrun@gmail.com)**
+- 📞 Contact: **[yuriihyrun@gmail.com](mailto:yurii.hyrun@gmail.com)**
 
 ---
 
