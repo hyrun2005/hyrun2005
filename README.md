@@ -23,13 +23,13 @@
 <div align="center">
 
 **Data**<br>
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=22D3EE) ![Recharts](https://img.shields.io/badge/Recharts-0d1117?style=flat-square)
+![SQL](assets/badge-sql.svg) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=22D3EE) ![Recharts](assets/badge-recharts.svg)
 
 **Building**<br>
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=22D3EE) ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=22D3EE) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=22D3EE)
 
 **Quality**<br>
-![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=flat-square) ![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=flat-square&logo=selenium&logoColor=22D3EE) ![Pytest](https://img.shields.io/badge/Pytest-0d1117?style=flat-square&logo=pytest&logoColor=22D3EE) ![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman&logoColor=22D3EE) ![Jira](https://img.shields.io/badge/Jira-0d1117?style=flat-square&logo=jira&logoColor=22D3EE)
+![Playwright](assets/badge-playwright.svg) ![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=flat-square&logo=selenium&logoColor=22D3EE) ![Pytest](https://img.shields.io/badge/Pytest-0d1117?style=flat-square&logo=pytest&logoColor=22D3EE) ![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman&logoColor=22D3EE) ![Jira](https://img.shields.io/badge/Jira-0d1117?style=flat-square&logo=jira&logoColor=22D3EE)
 
 </div>
 
@@ -57,4 +57,4 @@
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-<p align="center"><b>Open to Data Analyst opportunities.</b> Let's talk on <a href="PASTE_YOUR_LINKEDIN_URL">LinkedIn</a>.</p>
+<p align="center"><b>Open to Data Analyst opportunities.</b> Let's talk on <a href="https://www.linkedin.com/in/yurii-hyrun/">LinkedIn</a>.</p>
