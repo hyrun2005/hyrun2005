@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Yurii Hyrun: aspiring data analyst and software tester in Warsaw" width="100%">
+<img src="assets/banner.svg" alt="Yurii Hyrun, software tester moving into data analytics, Warsaw. A marble bust drawn with letters and numbers." width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&labelColor=22D3EE)](PASTE_YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a0a0a?style=for-the-badge&labelColor=A3E635)](https://www.linkedin.com/in/yurii-hyrun/)
 
 </div>
 
@@ -23,13 +23,13 @@
 <div align="center">
 
 **Data**<br>
-![SQL](assets/badge-sql.svg) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=22D3EE) ![Recharts](assets/badge-recharts.svg)
+![SQL](assets/badge-sql.svg) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=A3E635) ![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=A3E635) ![Recharts](assets/badge-recharts.svg)
 
 **Building**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=22D3EE) ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=22D3EE) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=22D3EE)
+![FastAPI](https://img.shields.io/badge/FastAPI-0a0a0a?style=flat-square&logo=fastapi&logoColor=A3E635) ![React](https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=A3E635) ![Git](https://img.shields.io/badge/Git-0a0a0a?style=flat-square&logo=git&logoColor=A3E635)
 
 **Quality**<br>
-![Playwright](assets/badge-playwright.svg) ![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=flat-square&logo=selenium&logoColor=22D3EE) ![Pytest](https://img.shields.io/badge/Pytest-0d1117?style=flat-square&logo=pytest&logoColor=22D3EE) ![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman&logoColor=22D3EE) ![Jira](https://img.shields.io/badge/Jira-0d1117?style=flat-square&logo=jira&logoColor=22D3EE)
+![Playwright](assets/badge-playwright.svg) ![Selenium](https://img.shields.io/badge/Selenium-0a0a0a?style=flat-square&logo=selenium&logoColor=A3E635) ![Pytest](https://img.shields.io/badge/Pytest-0a0a0a?style=flat-square&logo=pytest&logoColor=A3E635) ![Postman](https://img.shields.io/badge/Postman-0a0a0a?style=flat-square&logo=postman&logoColor=A3E635) ![Jira](https://img.shields.io/badge/Jira-0a0a0a?style=flat-square&logo=jira&logoColor=A3E635)
 
 </div>
 
